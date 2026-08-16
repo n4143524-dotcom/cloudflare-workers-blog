@@ -1,0 +1,9 @@
+name = "cfblog"
+main = "index.js"
+compatibility_date = "2026-08-17"
+
+# Wrangler 4.45+ can automatically provision this KV namespace on deploy.
+# The namespace id is intentionally omitted so each Cloudflare account gets
+# its own isolated CFBLOG namespace.
+[[kv_namespaces]]
+binding = "CFBLOG"
