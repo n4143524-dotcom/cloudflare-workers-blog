@@ -1,0 +1,3 @@
+# CF-Blog currently stores its admin credentials in index.js.
+# Do not put production secrets in this file. This file is only a placeholder
+# for future configuration migration.
