@@ -6,9 +6,9 @@
 
 **现在推荐直接使用上面的「Deploy to Cloudflare」按钮部署。** Cloudflare Workers 支持从公开 GitHub 仓库创建项目，并可根据 Wrangler 配置自动创建需要的 KV 资源。citeturn0search1turn2search0
 
-演示地址: [https://blog.gezhong.vip](https://blog.gezhong.vip "CF-Blog 演示站点")
+原项目演示地址: [https://blog.gezhong.vip](https://blog.gezhong.vip "CF-Blog 演示站点")
 
-### TG 讨论群: [@CloudflareBlog](https://t.me/cloudflareblog "")
+### 原项目TG 讨论群: [@CloudflareBlog](https://t.me/cloudflareblog "")
 
 # 主要特点
 * 使用 Workers 提供的 KV 作为数据库
